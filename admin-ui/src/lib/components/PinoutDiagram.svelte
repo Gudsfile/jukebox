@@ -71,9 +71,9 @@
     {#each wiring.unmapped as { key, bcm } (key)}
       <p class="error">GPIO{bcm} ({key}) is not on the 40-pin header.</p>
     {/each}
-    <small
-      >Diagram © Raspberry Pi Ltd, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</small
-    >
+    <small>
+      Diagram © Raspberry Pi Ltd, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+    </small>
   </figcaption>
 </figure>
 

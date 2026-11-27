@@ -57,9 +57,9 @@
   {#if version === 'unknown'}
     {version} •
   {:else if version}
-    <a href={`https://github.com/Gudsfile/jukebox/releases/tag/v${version}`} target="_blank" rel="noopener noreferrer"
-      >v{version}</a
-    > •
+    <a href={`https://github.com/Gudsfile/jukebox/releases/tag/v${version}`} target="_blank" rel="noopener noreferrer">
+      v{version}
+    </a> •
   {/if}
   made with ❤️ & 💿 •
   <a href="https://github.com/Gudsfile/jukebox" target="_blank" rel="noopener noreferrer">view on GitHub</a>
