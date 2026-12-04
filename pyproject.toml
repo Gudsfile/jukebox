@@ -9,8 +9,8 @@ requires-python = ">=3.11,<3.16"
 dependencies = [
     "pydantic==2.14.4",
     "questionary==2.1.1",
-    "soco==0.32.4",
-    "typer==0.29.2",
+    "soco==0.32.5",
+    "typer==0.29.3",
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -31,7 +31,7 @@ Repository = "https://github.com/Gudsfile/jukebox"
 [project.optional-dependencies]
 api = [
     "fastapi==0.165.0",
-    "uvicorn==0.54.0",
+    "uvicorn==0.55.0",
 ]
 ui = [
     "gukebox[api]",
@@ -48,7 +48,7 @@ dev = [
     "pytest==9.2.0",
     "pytest-mock==3.17.0",
     "ruff==0.17.6",
-    "ty==0.0.108",
+    "ty==0.0.114",
 ]
 
 [tool.ruff]
