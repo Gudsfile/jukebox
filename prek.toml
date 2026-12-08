@@ -19,7 +19,7 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/astral-sh/uv-pre-commit"
-rev = "0.13.10" # uv version.
+rev = "0.13.12" # uv version.
 hooks = [
     # Update the uv lockfile
     { id = "uv-lock" },
