@@ -1,3 +1,5 @@
+<!-- made v0.9.0 -->
+
 # Madefile
 
 Development tasks for [made](https://github.com/Tarektouati/made). made reads this file by default:
