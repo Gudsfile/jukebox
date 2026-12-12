@@ -3,8 +3,10 @@
 Development tasks for [made](https://github.com/Tarektouati/made). made reads this file by default:
 
 ```text
-made            # list tasks
-made run-ui     # run a task
+made                        # list tasks
+made run-ui                 # run a task
+made run-ui --port 9000     # run a task with arguments, passed to its script
+made --dry-run <task>       # show what a task would run without running it
 ```
 
 ### run-ui
