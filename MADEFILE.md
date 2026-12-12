@@ -8,13 +8,13 @@ made run-ui     # run a task
 ```
 
 ### run-ui
-Build the admin UI into the Python app and serve it with jukebox-admin ui.
+Build the admin UI into the Python app and serve it with jukebox-admin ui. Arguments are passed to jukebox-admin ui (e.g. --port 9000).
 ```shell
 npm --prefix admin-ui install
 npm --prefix admin-ui run build -- --outDir ../jukebox/adapters/inbound/admin/static --emptyOutDir
 # --emptyOutDir also removes the versioned .gitkeep that keeps the directory in git
 touch jukebox/adapters/inbound/admin/static/.gitkeep
-uv run --extra ui jukebox-admin ui
+uv run --extra ui jukebox-admin ui "$@"
 ```
 
 ### run-soco
