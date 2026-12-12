@@ -18,9 +18,11 @@ uv run --extra ui jukebox-admin ui "$@"
 ```
 
 ### run-soco
-Open an interactive Python shell with SoCo objects ready to use.
+Open an interactive Python shell with SoCo objects ready to use. An optional argument sets the uri variable (default: spotify:album:3IvUwbVgAZSqNh06PVxwG7).
 ```shell
 uv run python -i -c "
+import sys
+
 from soco.plugins.sharelink import ShareLinkPlugin
 from rich.console import Console
 from rich.table import Table
@@ -33,7 +35,7 @@ player = SonosPlayerAdapter(
 )
 speaker = player.speaker
 sharelink = ShareLinkPlugin(speaker)
-uri = 'spotify:album:3IvUwbVgAZSqNh06PVxwG7'
+uri = sys.argv[1] if len(sys.argv) > 1 else 'spotify:album:3IvUwbVgAZSqNh06PVxwG7'
 
 table = Table(title='Dev Shell', show_header=True, header_style='bold cyan')
 table.add_column('Variable', style='bold green')
@@ -43,11 +45,11 @@ table.add_column('Description')
 table.add_row('player', type(player).__name__, 'SonosPlayerAdapter')
 table.add_row('speaker', type(speaker).__name__, f'Sonos: {speaker.player_name}')
 table.add_row('sharelink', type(sharelink).__name__, 'ShareLinkPlugin')
-table.add_row('uri', type(uri).__name__, 'Spotify album URI')
+table.add_row('uri', type(uri).__name__, 'URI to play')
 
 Console().print(table)
 print()
-"
+" "$@"
 ```
 
 ### check
