@@ -61,6 +61,12 @@ uv run --extra api --extra ui ty check
 uv run --extra api --extra ui pytest
 ```
 
+### test
+Run the Python tests. Arguments are passed to pytest (e.g. -k transition).
+```shell
+uv run --extra api --extra ui pytest "$@"
+```
+
 ### check-ui
 Run the admin UI checks run by CI.
 ```shell
