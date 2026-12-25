@@ -26,6 +26,6 @@
     "svelte": "^5.63.0",
     "vite": "^8.4.5",
     "vitest": "^5.1.2",
-    "vitest-leak-detector": "^1.1.1"
+    "vitest-leak-detector": "^2.0.0"
   }
 }
