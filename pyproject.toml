@@ -10,7 +10,7 @@ dependencies = [
     "pydantic==2.14.4",
     "questionary==2.1.1",
     "soco==0.33.0",
-    "typer==0.29.3",
+    "typer==0.29.5",
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -30,8 +30,8 @@ Repository = "https://github.com/Gudsfile/jukebox"
 
 [project.optional-dependencies]
 api = [
-    "fastapi==0.168.0",
-    "uvicorn==0.56.0",
+    "fastapi==0.168.3",
+    "uvicorn==0.58.0",
 ]
 ui = [
     "gukebox[api]",
@@ -47,8 +47,8 @@ pn532 = [
 dev = [
     "pytest==9.2.0",
     "pytest-mock==3.17.0",
-    "ruff==0.17.7",
-    "ty==1.4.0",
+    "ruff==0.17.8",
+    "ty==1.5.0",
 ]
 
 [tool.ruff]
