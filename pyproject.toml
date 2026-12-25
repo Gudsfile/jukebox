@@ -1,6 +1,6 @@
 [project]
 name = "gukebox"
-version = "1.10.2"
+version = "1.10.3"
 description = "A Jukebox to play music on speakers using 'CD' with NFC tag"
 authors = [{ name = "Gudsfile" }]
 readme = "README.md"
