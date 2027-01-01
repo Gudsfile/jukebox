@@ -6,15 +6,50 @@
         "shuffle": true
       }
     },
-    "Another:tag:uid": {
-      "uri": "spotify:album:3IvUwbVgAZSqNh06PVxwG7",
+    "spotify:uri:tag": {
+      "uri": "spotify:album:4m2880jivSbbyEGAKfITCa",
       "metadata": {
-        "artist": "Zubi",
-        "album": "Dear Z"
+        "artist": "Daft Punk",
+        "album": "Random Access Memories"
       }
     },
-    "A:third:tag:uid": {
-      "uri": "x-rincon-playlist:RINCON_xxx#A:ALBUM/Added%20NAS%20Library"
+    "spotify:link:tag": {
+      "uri": "https://open.spotify.com/album/4m2880jivSbbyEGAKfITCa",
+      "metadata": {
+        "artist": "Daft Punk",
+        "album": "Random Access Memories"
+      }
+    },
+    "tidal:link:tag": {
+      "uri": "https://tidal.com/browse/album/20115556",
+      "metadata": {
+        "artist": "Daft Punk",
+        "album": "Random Access Memories"
+      }
+    },
+    "deezer:link:tag": {
+      "uri": "https://www.deezer.com/album/6575789",
+      "metadata": {
+        "artist": "Daft Punk",
+        "album": "Random Access Memories"
+      }
+    },
+    "apple:music:link:tag": {
+      "uri": "https://music.apple.com/us/album/random-access-memories/617154241",
+      "metadata": {
+        "artist": "Daft Punk",
+        "album": "Random Access Memories"
+      }
+    },
+    "sonos:library:tag": {
+      "uri": "x-rincon-playlist:RINCON_xxx#A:ALBUM/Random%20Access%20Memories",
+      "metadata": {
+        "artist": "Daft Punk",
+        "album": "Random Access Memories"
+      }
+    },
+    "http:file:tag": {
+      "uri": "http://192.168.1.x/music/track.mp3"
     }
   }
 }
