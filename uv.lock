@@ -218,7 +218,7 @@ wheels = [
 
 [[package]]
 name = "fastapi"
-version = "0.168.3"
+version = "0.169.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
@@ -229,9 +229,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "typing-inspection" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/10/90/26e35edac22d795c259f9c54dc97c28a08b53ec03c35225bfc5426974341/fastapi-0.168.3.tar.gz", hash = "sha256:cf94ae7ed632d1aefcd67c57367eef87550e553be913298775648f731fcc6c02", size = 569014, upload-time = "2026-12-17T21:44:07.009Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/de/0b/2233c6688697f55de2e1f2db264b63b2e04b0f7674e58a0712681f1f307f/fastapi-0.169.1.tar.gz", hash = "sha256:2c3bdf812f96a5c4da374312e888acf53616422f1bd37245ad012d8fd8fb1538", size = 579435, upload-time = "2026-12-27T20:44:35.324Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5e/96/f77bb3a0a3fdaa6877bbe4cebf2b9792e495a267c3ded1483fe73f296b58/fastapi-0.168.3-py3-none-any.whl", hash = "sha256:8e53f25ff06f116f30b2478938bce798b8456b2c0ae0d3ef91939ae423226fcb", size = 165471, upload-time = "2026-12-17T21:44:05.508Z" },
+    { url = "https://files.pythonhosted.org/packages/4d/44/56f322228e3be06180d3576bb4fed44d6c0568aab628181b5cf58c209a5e/fastapi-0.169.1-py3-none-any.whl", hash = "sha256:36fc8b54417050d6f22dda732c604764e0a433130430019cca8b9ade5ebca995", size = 169905, upload-time = "2026-12-27T20:44:33.678Z" },
 ]
 
 [[package]]
@@ -270,15 +270,15 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "fastapi", marker = "extra == 'api'", specifier = "==0.168.3" },
+    { name = "fastapi", marker = "extra == 'api'", specifier = "==0.169.1" },
     { name = "gukebox", extras = ["api"], marker = "extra == 'ui'" },
     { name = "lgpio", marker = "python_full_version < '3.13' and extra == 'pn532'", specifier = "==0.2.2.0" },
     { name = "pydantic", specifier = "==2.14.4" },
     { name = "pyserial", marker = "extra == 'pn532'", specifier = "==3.5" },
     { name = "questionary", specifier = "==2.1.1" },
-    { name = "soco", specifier = "==0.33.0" },
+    { name = "soco", specifier = "==0.33.4" },
     { name = "spidev", marker = "extra == 'pn532'", specifier = "==3.8" },
-    { name = "typer", specifier = "==0.29.5" },
+    { name = "typer", specifier = "==0.30.1" },
     { name = "uvicorn", marker = "extra == 'api'", specifier = "==0.58.0" },
 ]
 provides-extras = ["api", "ui", "pn532"]
@@ -809,7 +809,7 @@ wheels = [
 
 [[package]]
 name = "soco"
-version = "0.33.0"
+version = "0.33.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "appdirs" },
@@ -818,9 +818,9 @@ dependencies = [
     { name = "requests" },
     { name = "xmltodict" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/35/45/c8ece2dab4c4c779be60a91579dc0da0b7b389b6a424a1e0c48549672e01/soco-0.33.0.tar.gz", hash = "sha256:3eafb411bfeba0390b6b4d26cd4ef450d4aac44ec51152f8b122abb70d8b7a94", size = 789835, upload-time = "2026-12-11T08:42:36.719Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/64/66/62284ff44008f4139020a4dfbfbe6d6476dd3a7c590ad274172c7b46b1e1/soco-0.33.4.tar.gz", hash = "sha256:519a80eb9471e385596696ed8fc7a8e7003aba2faea5831c12dea73555e69ff9", size = 804601, upload-time = "2026-12-27T12:00:15.68Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a1/b9/69fc7f7e6b249ccf4b911a10ae822903122ff4dc0088bad2bcdc75683561/soco-0.33.0-py3-none-any.whl", hash = "sha256:42516c9131c257427041012b3c831874fa4b23e9e1f84c9ee6d1b70c1171081d", size = 180882, upload-time = "2026-12-11T08:42:34.788Z" },
+    { url = "https://files.pythonhosted.org/packages/20/f4/676a183d5d734e8b039bb124838ea4432033609435630bdea887c93b5bb6/soco-0.33.4-py3-none-any.whl", hash = "sha256:cefb817995e97606d20b961cb0faa3dde6d3479669aaffc79d4e95cdbb379189", size = 183935, upload-time = "2026-12-27T12:00:13.395Z" },
 ]
 
 [[package]]
@@ -869,7 +869,7 @@ wheels = [
 
 [[package]]
 name = "typer"
-version = "0.29.5"
+version = "0.30.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
@@ -878,9 +878,9 @@ dependencies = [
     { name = "rich" },
     { name = "shellingham" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a8/84/3551659d0d3d54c329b8ac35754c17e4e1270f59910c2c1e5a13f7366d29/typer-0.29.5.tar.gz", hash = "sha256:10a9806f2b03a5579ab2ebce39c5daba9c268b61b1a3e485db040ea0e1342e68", size = 209246, upload-time = "2026-12-18T15:48:00.796Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/18/51/023fa24a8cae06262fa95852a55cf91f243b32cc353af74fe23b2cfb770a/typer-0.30.1.tar.gz", hash = "sha256:bd3dc915be19531d07f0414cef6b93353168238b323a310b48175d1c11aaedb0", size = 212779, upload-time = "2026-12-26T13:11:23.797Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0b/83/931bcfca2b987c78713060d24dcd017f39584588d0a6e0caafff037a4089/typer-0.29.5-py3-none-any.whl", hash = "sha256:4faa8363dddaf3637e17aa3c172ae6d8e036da07cf8956d405e9acaff78d737b", size = 124255, upload-time = "2026-12-18T15:47:59.879Z" },
+    { url = "https://files.pythonhosted.org/packages/8f/1a/2e6a4175e32b1761f722d58d0cabcf3120ba4b6f36d83600d93c67a299d8/typer-0.30.1-py3-none-any.whl", hash = "sha256:598887a1a4367d0d2ff3d94006e35a60acd410a6911c63d1df4250e70391b0bd", size = 124277, upload-time = "2026-12-26T13:11:22.272Z" },
 ]
 
 [[package]]
